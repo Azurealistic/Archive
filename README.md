@@ -1,2 +1,2 @@
 # Blog
-This is my humble blog.
+This is a humble blog.
